@@ -11,3 +11,5 @@
 - `Ihor-Kravets-CV-EN.pdf`, `Ihor-Kravets-CV-UA.pdf`: резюме.
 
 Після кожної зміни `index.html` запустити `python3 make-uk.py`, щоб оновити `uk.html`.
+
+Усе, що потрапляє в гілку `main`, за кілька хвилин саме з'являється на живому сайті (GitHub Pages, адресу ihor.ikravets.com.ua віддає сервер бюро).
