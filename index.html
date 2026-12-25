@@ -3,11 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ihor Kravets</title>
+<title>Ihor Kravets: human rights defender, trainer, lawyer</title>
 <meta name="description" content="Ihor Kravets, lawyer and human rights defender from Ukraine. Lectures, training, expert missions and partnerships: protection of human rights defenders, rights during war and mobilisation, access to a lawyer.">
 <link rel="canonical" href="https://ihor.ikravets.com.ua/">
+<link rel="alternate" hreflang="en" href="https://ihor.ikravets.com.ua/"><link rel="alternate" hreflang="uk" href="https://ihor.ikravets.com.ua/uk.html"><link rel="alternate" hreflang="x-default" href="https://ihor.ikravets.com.ua/">
 <meta property="og:url" content="https://ihor.ikravets.com.ua/"><meta property="og:type" content="profile"><meta property="og:image" content="https://ihor.ikravets.com.ua/og.jpg">
-<meta property="og:title" content="Ihor Kravets, lawyer and human rights defender"><meta property="og:description" content="Lectures, training, expert missions and partnerships.">
+<meta property="og:title" content="Ihor Kravets, lawyer and human rights defender"><meta property="og:description" content="Lectures, training, expert missions and partnerships."><meta property="og:locale" content="en_GB">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","url":"https://ihor.ikravets.com.ua/","inLanguage":"en","mainEntity":{"@type":"Person","@id":"https://ihor.ikravets.com.ua/#person","name":"Ihor Kravets","alternateName":"Ігор Кравець","jobTitle":"Lawyer, human rights defender, trainer","url":"https://ihor.ikravets.com.ua/","image":"https://ihor.ikravets.com.ua/hero.webp","knowsAbout":["Protection of human rights defenders","Human rights during war and mobilisation","Right to defence and access to legal aid"],"sameAs":["https://www.linkedin.com/in/igor-kravets-274b9b10a/"]}}
+</script>
+<script>
+// Мову задає адреса: / англійська, /uk.html українська. Українського читача з / переводимо на /uk.html, якщо він сам не обрав англійську.
+if(document.documentElement.lang==='en'){let s='';try{s=localStorage.getItem('lang')}catch{}
+if(!document.referrer.startsWith(location.origin+'/')&&(s==='uk'||(!s&&/^(uk|ru)/i.test(navigator.language||''))))location.replace('uk.html'+location.hash)}
+</script>
 <style>
 @font-face{font-family:"Golos Text";src:url(fonts/golos-text-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
 @font-face{font-family:"Golos Text";src:url(fonts/golos-text-cyrillic-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0301,U+2116,U+0400-045F,U+0490-0491,U+04B0-04B1}
@@ -37,7 +46,7 @@ body [lang=uk]{display:none}[data-lang=uk] body [lang=uk]{display:inline}[data-l
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgb(7 13 36/.82) 0,rgb(7 13 36/.55) 46%,rgb(7 13 36/0) 66%)}
 nav{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding:16px var(--side);font-size:16px}
 nav>a{text-decoration:none;padding:9px 0}nav>a:hover{text-decoration:underline}nav>a:first-child{font:600 21px/1.2 "Source Serif 4",serif;margin-inline-end:auto}
-nav div{display:flex}nav button{min-height:44px;min-width:44px;padding:0 10px;border:0;background:none;font:500 16px "Golos Text",sans-serif;color:#fff;opacity:.72;cursor:pointer}nav button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+nav div{display:flex}nav div a{display:flex;align-items:center;text-decoration:none;min-height:44px;min-width:44px;padding:0 10px;border:0;background:none;font:500 16px "Golos Text",sans-serif;color:#fff;opacity:.72;cursor:pointer}nav a[aria-current=page]{opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
 .say{position:relative;z-index:1;align-self:center;padding:min(4vw,4svh) 0 min(7vw,9svh) var(--side);width:min(58%,calc(var(--side) + 680px))}
 .say p{font-size:clamp(18px,1.55vw,22px);line-height:1.5;max-width:27em;margin:min(26px,3.4svh) 0 min(36px,4.4svh)}
 @media(max-width:900px){.hero{min-height:0;display:block}.hero picture{position:static;display:block;-webkit-mask-image:none;mask-image:none}.hero picture img{aspect-ratio:1/.92;height:auto;max-height:45svh;object-position:50% 0}.hero::after{display:none}.say{width:auto;padding:26px var(--pad) 48px;max-width:720px}nav>a:not(:first-child){display:none}}
@@ -45,7 +54,7 @@ nav div{display:flex}nav button{min-height:44px;min-width:44px;padding:0 10px;bo
 <header class="hero">
 <nav aria-label="Main"><a href="#top"><span lang="en">Ihor Kravets</span><span lang="uk">Ігор Кравець</span></a>
 <a href="#work"><span lang="en">Invite me</span><span lang="uk">Запросити</span></a><a href="#talks"><span lang="en">Lectures</span><span lang="uk">Лекції</span></a><a href="#base"><span lang="en">Project</span><span lang="uk">Проєкт</span></a><a href="#done"><span lang="en">Results</span><span lang="uk">Результати</span></a>
-<div><button id="b-en" type="button" aria-pressed="true">EN</button><button id="b-uk" type="button" aria-pressed="false">УКР</button></div></nav>
+<div><a id="b-en" href="./" hreflang="en" aria-current="page">EN</a><a id="b-uk" href="uk.html" hreflang="uk">УКР</a></div></nav>
 <picture><source media="(max-width:900px)" srcset="hero-m.webp"><img src="hero.webp" width="2000" height="1117" alt="Ihor Kravets" fetchpriority="high"></picture>
 <div class="say" id="top">
 <h1><span lang="en">Human rights where they are hardest to defend</span><span lang="uk">Права людини там, де їх найважче захистити</span></h1>
@@ -284,10 +293,10 @@ const mail=()=>{const u=L==='uk'?1:0,v=i=>$(i).value.trim(),b=what[+document.que
 if(!TO)$('s-cp').onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(msg)}catch{ok=false}$('note').innerHTML=ok?t('Copied. Paste it into a LinkedIn message.','Скопійовано. Вставте в повідомлення LinkedIn.'):msg.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])).replace(/\n/g,'<br>')};
 $('f').addEventListener('input',()=>{$('note').innerHTML=N0;mail()});$('f').addEventListener('submit',e=>e.preventDefault());
 document.addEventListener('click',e=>{const a=e.target.closest('[data-t]');if(a){document.querySelector(`input[name=what][value="${a.dataset.t}"]`).checked=true;mail()}});
-const set=l=>{L=l;const r=document.documentElement;r.dataset.lang=r.lang=l;for(const k of['en','uk'])$('b-'+k).setAttribute('aria-pressed',k===l);$('cv1').href=`Ihor-Kravets-CV-${l==='uk'?'UA':'EN'}.pdf`;$('i-when').placeholder=l==='uk'?'наприклад, березень, Душанбе':'for example, March, Dushanbe';try{localStorage.setItem('lang',l)}catch{}mail()};
-$('b-en').onclick=()=>set('en');$('b-uk').onclick=()=>set('uk');
-let s='';try{s=localStorage.getItem('lang')}catch{}
-set(s==='uk'||(!s&&/^(uk|ru)/i.test(navigator.language||''))?'uk':'en');
+for(const k of['en','uk'])$('b-'+k).onclick=()=>{try{localStorage.setItem('lang',k)}catch{}};
+L=document.documentElement.lang;
+$('cv1').href=`Ihor-Kravets-CV-${L==='uk'?'UA':'EN'}.pdf`;$('i-when').placeholder=L==='uk'?'наприклад, березень, Душанбе':'for example, March, Dushanbe';
+document.querySelectorAll(`body [lang=${L==='uk'?'en':'uk'}]`).forEach(e=>e.remove());mail();
 window.D={topics,rec,deg,crs};
 }
 </script>
